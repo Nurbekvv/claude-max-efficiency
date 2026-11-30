@@ -37,6 +37,7 @@ The subscription is the project's primary research and validation platform:
 
 - [Token Efficiency Guide](docs/token-efficiency.md) — practical habits for
   getting more from Claude with fewer tokens.
+- [Stability Guide](docs/stability.md) — how to get consistent results in long sessions.
 - [Prompt Templates](prompts/README.md) — copy-paste templates for common tasks.
 
 ## Status
