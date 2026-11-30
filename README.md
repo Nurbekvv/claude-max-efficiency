@@ -33,6 +33,11 @@ The subscription is the project's primary research and validation platform:
 - Testing workflows end-to-end before documenting them.
 - Validating every recommendation in practice before sharing it.
 
+## Documentation
+
+- [Token Efficiency Guide](docs/token-efficiency.md) — practical habits for
+  getting more from Claude with fewer tokens.
+
 ## Status
 
 Early-stage. The repository will grow as experiments are completed and results
