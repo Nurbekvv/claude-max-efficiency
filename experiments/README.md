@@ -47,6 +47,7 @@ comparisons and label estimates clearly.
 
 ## Files
 
+- [001-rewrite.md](001-rewrite.md) — vague vs structured rewrite prompt.
 - [TEMPLATE.md](TEMPLATE.md) — copy this for each experiment.
 - [results.csv](results.csv) — running log of all experiments.
 
