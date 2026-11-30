@@ -46,6 +46,10 @@ The subscription is the project's primary research and validation platform:
 Early-stage. The repository will grow as experiments are completed and results
 are validated.
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ## Contact
 
 If you would like to collaborate or share feedback, open an issue.
